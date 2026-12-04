@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class timetable</title>
+    <style>
+        body {
+            background :black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        table {
+            background:white;
+            boarder-collapse: collapse;
+            width:95%;
+            max-width: 700px;
+            boarder:4px solid white;
+
+        }
+        th, td {
+            boarder:2px solid white;
+            padding: 10px;
+            font-size: 14px;
+            font-weight: bold;
+            vertical-align: top;
+        }
+        th {
+            background: black;
+            color: white;
+            text-align: left;
+        }
+        th:first-child {
+            background:#FFA500;
+            color: black;
+        }
+        .day {
+            background: #FFA500;
+            width: 80px;
+        }
+        .yellow {
+            background: #FFFF00;
+        }
+        .green {
+            background: #00A651;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <th TIME/DAY</th>
+                <th>7:00 AM - 11:00AM</th>
+                <th>11:00 AM - 3:00 PM</th>
+                <th>3:00 PM - 7:00 PM</th>
+        </tr>
+        <tr>
+            <td class="day">Monday</td>
+            <td class="yellow">CSC2100<br>ABC212<br>Mr Jackson<br>Ngetich</td>
+                <td class="yellow">CSC2120<br>ABC213<br>Dr Eric Sifuna</td>
+                <td class="yellow">CSC2130<br>ABC214<br>Dr Juma<br>Kilwake</td>
+        </tr>
+        <tr>
+            <td class="day">Tuesday</td>
+            <td class="yellow">CSC2170<br>ABC317<br>Mr Peter<br>Barasa</td>
+                <td class="yellow">CSC2150<br>ABC212<br>Dr Dorcas Arshley</td>
+                <td class="yellow">CSC2170 PRAC<br>ABC 318<br>Ms Emily<br>Juma</td>
+
+        </tr>
+        <tr>
+            <td class="day">Wednesday</td>
+            <td class="yellow">CSC2100 PRAC<br>ABC 318<br>Ms Emily Juma</td>
+                <td class="yellow">CSC2130 PRAC<br>ABC212<br>Dr Margeret<br>Afwande</td>
+                <td class="yellow">CSC2140<br>ABC318<br>Dr Dickson<br> Gekombe</td>
+        </tr>
+        <tr>
+            <td class="day">Thursday</td>
+            <td class="yellow">CSC2110<br>ABB114<br>Dr Richard<br>Rono</td>
+                <td class="yellow">CSC2160<br>ABB206<br>Ms. Perez Nerima</td>
+                <td class="yellow">CSC2130 ABC214<br>Dr Juma<br>Kilwake</td>
+        </tr>
+<tr>
+    <td class="day">Friday</td>
+    <td class="yellow">CSC2120 PRAC<br>LAB<br>Dr.Margeret<br>Afwande</td>
+    <td class="green"></td>
+    <td class="green"></td>
+</tr>
+</table>
+</body>
+</html>
