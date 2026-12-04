@@ -1,13 +1,13 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: yellow;
+    background-color: white;
     color: #033;
     margin: 0;
     line-height:1.6;
 }
 header {
     background: dark-green;
-    color: white;
+    color: black;
     padding:20px;
     text-align: center;
 }
@@ -36,6 +36,8 @@ img{
     height:auto;
 }
 table{
+    text-align: center;
+    color:#033;
     width;100%;
     border-collapse:collapse;
 }
