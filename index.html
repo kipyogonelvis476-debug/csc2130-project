@@ -38,6 +38,13 @@
                 <figcaption>Livestock Farming</figcaption>
             </figure>
         </section>
+        <section>
+            <h2>Farm Activities Video</h2>
+            <video width="400"controls>
+                <source src="videos/farm.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
        
         <section>
             <h2>Farm Records Table</h2>
@@ -64,13 +71,33 @@
                 </tr>
             </table>
         </section>
-         <section>
-            <h2>Farm Activities Video</h2>
-            <video width="400"controls>
-                <source src="videos/farm.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
+        <section>
+            <h2>Add Farm Record</h2>
+            <form action="#" method="get">
+                <label for="activity">Farm Activity:</label>
+                <input type="text" id="activity" name="activity" placeholder="Enter farm activity" required>
+                <br><br>
+                <label for="crop">Crop name</label>
+                <input type="text" id="crop" placeholder="Crop name" required>
+                <br><br>
+                <label for="recordDate">Record Date:</label>
+                <input type="date" id="recordDate" name="recordDate" min="2020-01-01" max="2020-12-31" required>
+                <br><br>
+                <label for="quantity">Quantity(kg)</label>
+                <input type="number" id="quantity" name="quantity" min="1" max="10000" required>
+                <br><br>
+                <label for="status">Record Status:</label>
+                <select id="status" name="status" required>
+                    <option value="">Select status</option>
+                    <option value="">Completed</option>
+                    <option value="">Ongoing</option>
+                    <option value="">Pending</option>
+                </select>
+                <br><br>
+                <button type="submit">Save Farm Records</button>
+            </form>
         </section>
+         
 
     </main>
 <p>Welcome to my CSC2130 Project.This website will showcase my work and progress throughout the course.</p>
